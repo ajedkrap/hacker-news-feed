@@ -1,5 +1,6 @@
 import React from 'react';
-import { TouchableOpacity, Text, StyleSheet } from 'react-native';
+import { TouchableOpacity, StyleSheet } from 'react-native';
+import { MaterialDesignIcons as Icon } from '@react-native-vector-icons/material-design-icons';
 import { useBookmarkStore } from '../store/bookmarkStore';
 import { type Article } from '../../../shared/types/article';
 
@@ -9,7 +10,7 @@ interface BookmarkButtonProps {
 
 const BookmarkButton: React.FC<BookmarkButtonProps> = ({ article }) => {
   const { bookmarks, addBookmark, removeBookmark } = useBookmarkStore();
-  const isBookmarked = bookmarks.some((b) => b.id === article.id);
+  const isBookmarked = bookmarks.some(b => b.id === article.id);
 
   const handlePress = () => {
     if (isBookmarked) {
@@ -21,7 +22,11 @@ const BookmarkButton: React.FC<BookmarkButtonProps> = ({ article }) => {
 
   return (
     <TouchableOpacity onPress={handlePress} style={styles.button}>
-      <Text style={styles.icon}>{isBookmarked ? '★' : '☆'}</Text>
+      <Icon
+        name={`bookmark${isBookmarked ? '' : '-outline'}`}
+        size={24}
+        color="#ff6600"
+      />
     </TouchableOpacity>
   );
 };

@@ -1,5 +1,7 @@
 import React from 'react';
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
+import { MaterialDesignIcons as Icon } from '@react-native-vector-icons/material-design-icons';
+import { colors, typography } from '../theme';
 
 interface ErrorStateProps {
   message: string;
@@ -9,7 +11,7 @@ interface ErrorStateProps {
 const ErrorState: React.FC<ErrorStateProps> = ({ message, onRetry }) => {
   return (
     <View style={styles.container}>
-      {/* // TODO: Add ICON */}
+      <Icon name="alert-circle-outline" size={48} color="#999" />
       <Text style={styles.title}>Something went wrong</Text>
       <Text style={styles.message}>{message}</Text>
       <TouchableOpacity style={styles.button} onPress={onRetry}>
@@ -20,11 +22,33 @@ const ErrorState: React.FC<ErrorStateProps> = ({ message, onRetry }) => {
 };
 
 const styles = StyleSheet.create({
-  container: { flex: 1, justifyContent: 'center', alignItems: 'center', padding: 24 },
-  title: { fontSize: 18, fontWeight: '600', color: '#1a1a1a', marginBottom: 8 },
-  message: { fontSize: 14, color: '#666', textAlign: 'center', marginBottom: 20 },
-  button: { backgroundColor: '#ff6600', paddingHorizontal: 24, paddingVertical: 12, borderRadius: 8 },
-  buttonText: { color: '#fff', fontWeight: '600', fontSize: 16 },
+  container: {
+    flex: 1,
+    justifyContent: 'center',
+    alignItems: 'center',
+    padding: 24,
+  },
+  title: {
+    ...typography.subheading,
+    color: colors.text,
+    marginBottom: 8,
+  },
+  message: {
+    ...typography.body,
+    color: colors.textSecondary,
+    textAlign: 'center',
+    marginBottom: 20,
+  },
+  button: {
+    backgroundColor: colors.primary,
+    paddingHorizontal: 24,
+    paddingVertical: 12,
+    borderRadius: 8,
+  },
+  buttonText: {
+    ...typography.button,
+    color: '#fff',
+  },
 });
 
 export default ErrorState;

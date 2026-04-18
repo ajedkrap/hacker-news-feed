@@ -22,6 +22,7 @@ import SortToggle from '../components/SortToggle';
 import SkeletonLoader from '../components/SkeletonLoader';
 import ErrorState from '../../../shared/components/ErrorState';
 import EmptyState from '../../../shared/components/EmptyState';
+import { colors, typography } from '../../../shared/theme';
 
 type Props = NativeStackScreenProps<FeedStackParamList, 'ArticleList'>;
 
@@ -130,12 +131,12 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   searchInput: {
-    backgroundColor: '#fff',
+    ...typography.body,
+    backgroundColor: colors.card,
     paddingHorizontal: 16,
     paddingVertical: 10,
-    fontSize: 16,
     borderBottomWidth: StyleSheet.hairlineWidth,
-    borderBottomColor: '#e0e0e0',
+    borderBottomColor: colors.border,
   },
 });
 

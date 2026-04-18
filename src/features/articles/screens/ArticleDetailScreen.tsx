@@ -11,6 +11,7 @@ import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { FeedStackParamList } from '../../../shared/types/navigation';
 import { formatRelativeTime } from '../utils/formatTime';
 import ShareButton from '../components/ShareButton';
+import { colors, fonts, typography } from '../../../shared/theme';
 
 type Props = NativeStackScreenProps<FeedStackParamList, 'ArticleDetail'>;
 
@@ -86,10 +87,8 @@ const styles = StyleSheet.create({
     padding: 20,
   },
   title: {
-    fontSize: 22,
-    fontWeight: '700',
-    color: '#1a1a1a',
-    lineHeight: 30,
+    ...typography.heading,
+    color: colors.text,
     marginBottom: 20,
   },
   metaRow: {
@@ -99,18 +98,17 @@ const styles = StyleSheet.create({
     paddingVertical: 8,
   },
   label: {
-    fontSize: 14,
-    color: '#999',
-    fontWeight: '500',
+    ...typography.body,
+    color: colors.textMuted,
   },
   value: {
-    fontSize: 14,
-    color: '#1a1a1a',
+    ...typography.body,
+    color: colors.text,
   },
   scoreValue: {
-    fontSize: 14,
-    color: '#ff6600',
-    fontWeight: '600',
+    ...typography.body,
+    color: colors.primary,
+    fontFamily: fonts.semiBold,
   },
   divider: {
     height: StyleSheet.hairlineWidth,
@@ -118,8 +116,8 @@ const styles = StyleSheet.create({
     marginVertical: 16,
   },
   link: {
-    fontSize: 14,
-    color: '#007AFF',
+    ...typography.body,
+    color: colors.link,
     marginTop: 4,
   },
 });

@@ -1,6 +1,7 @@
 import React, { memo } from 'react';
 import { View, Text, TouchableOpacity, StyleSheet } from 'react-native';
 import { SortOption } from '../../../shared/types/article';
+import { colors, fonts, typography } from '../../../shared/theme';
 
 interface SortToggleProps {
   current: SortOption;
@@ -45,12 +46,12 @@ const styles = StyleSheet.create({
     backgroundColor: '#f0f0f0',
   },
   active: {
-    backgroundColor: '#ff6600',
+    backgroundColor: colors.primary,
   },
   text: {
-    fontSize: 14,
-    fontWeight: '500',
-    color: '#666',
+    ...typography.body,
+    fontFamily: fonts.semiBold,
+    color: colors.textSecondary,
   },
   activeText: {
     color: '#fff',

@@ -10,6 +10,10 @@ import {
 import ArticleListScreen from '../features/articles/screens/ArticleListScreen';
 import ArticleDetailScreen from '../features/articles/screens/ArticleDetailScreen';
 import BookmarksScreen from '../features/bookmarks/screens/BookmarksScreen';
+import {
+  MaterialDesignIcons as Icon,
+  MaterialDesignIconsIconName as IconName,
+} from '@react-native-vector-icons/material-design-icons';
 
 const FeedStack = createNativeStackNavigator<FeedStackParamList>();
 const BookmarkStack = createNativeStackNavigator<BookmarkStackParamList>();
@@ -46,12 +50,17 @@ const BookmarkNavigator: React.FC = () => (
 );
 
 const AppNavigator: React.FC = () => {
+  const generateIcon = (name: IconName, color: string) => {
+    return <Icon name={name} size={24} color={color} />;
+  };
+
   return (
     <NavigationContainer>
       <Tab.Navigator
         screenOptions={{
           headerShown: false,
           tabBarActiveTintColor: '#ff6600',
+          tabBarInactiveTintColor: '#999',
         }}
       >
         <Tab.Screen
@@ -59,12 +68,11 @@ const AppNavigator: React.FC = () => {
           component={FeedNavigator}
           options={{
             tabBarLabel: 'Feed',
-            tabBarIcon: () => (
-              // Simple text icon — or use react-native-vector-icons
-              <React.Fragment>
-                {/* You can replace with an icon library later */}
-              </React.Fragment>
-            ),
+            tabBarIcon: ({ color, focused }) =>
+              generateIcon(
+                focused ? 'newspaper-variant' : 'newspaper-variant-outline',
+                color,
+              ),
           }}
         />
         <Tab.Screen
@@ -72,6 +80,8 @@ const AppNavigator: React.FC = () => {
           component={BookmarkNavigator}
           options={{
             tabBarLabel: 'Bookmarks',
+            tabBarIcon: ({ color, focused }) =>
+              generateIcon(focused ? 'bookmark' : 'bookmark-outline', color),
           }}
         />
       </Tab.Navigator>

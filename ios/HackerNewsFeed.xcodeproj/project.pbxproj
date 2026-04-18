@@ -7,23 +7,51 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0C005AD525FA42578ACF21B5 /* Merriweather-ExtraBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 607FC6B374024881A3DB1320 /* Merriweather-ExtraBoldItalic.ttf */; };
 		0C80B921A6F3F58F76C31292 /* libPods-HackerNewsFeed.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-HackerNewsFeed.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		1A515E4308DF479F90597466 /* Merriweather-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E4C304D3CC1C4424BB15F901 /* Merriweather-Light.ttf */; };
+		2B0AD77DA51A46C1BD6FA5C0 /* Merriweather-LightItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 1384F682FC0D4B478123AFAA /* Merriweather-LightItalic.ttf */; };
 		3B745A1131484D3AED150ED7 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		40C6CC16515D4E9885F7F44C /* Merriweather-SemiBoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 69EF53455DEC4EEF8621B39D /* Merriweather-SemiBoldItalic.ttf */; };
+		4EE8668F4A5441958823C95C /* Merriweather-MediumItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E3BC03B8E3E64E3BA6EE3F75 /* Merriweather-MediumItalic.ttf */; };
+		57FAA6927BBF4CF0956C77BC /* Merriweather-BlackItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6D9B61C63A7342449C9280EF /* Merriweather-BlackItalic.ttf */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		8C544C9C1F084F3EA7EAA2B5 /* Merriweather-BoldItalic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 877BBE251C614DEB9C128702 /* Merriweather-BoldItalic.ttf */; };
+		94ED1800244240C5BB9F8122 /* Merriweather-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 52CD006FE05242BE998FBCA4 /* Merriweather-SemiBold.ttf */; };
+		C1F263A3DC67416B81880433 /* Merriweather-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9E0092E234C242EF8CC6B8CD /* Merriweather-Medium.ttf */; };
+		CC2D684A3AA440ADB0B074B7 /* Merriweather-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 80B76E7294FA4B54AE214D3F /* Merriweather-Bold.ttf */; };
+		DF72AEBECDD44051A510AC44 /* Merriweather-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 004B8AFF5C8B4F40B463B1EE /* Merriweather-Black.ttf */; };
+		E5E96BB7419C46FA9FF9D927 /* Merriweather-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 3669A1FD3B8E4C37BBC970CD /* Merriweather-Regular.ttf */; };
+		EE41FBD100B34D66B51BB1BB /* Merriweather-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 4339364B13B44D0FAA9E699D /* Merriweather-ExtraBold.ttf */; };
+		F128E3A5FA804D38A1089A41 /* Merriweather-Italic.ttf in Resources */ = {isa = PBXBuildFile; fileRef = E8B0933B814E44F6B71FD124 /* Merriweather-Italic.ttf */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		004B8AFF5C8B4F40B463B1EE /* Merriweather-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Merriweather-Black.ttf"; path = "../assets/fonts/Merriweather-Black.ttf"; sourceTree = "<group>"; };
+		1384F682FC0D4B478123AFAA /* Merriweather-LightItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Merriweather-LightItalic.ttf"; path = "../assets/fonts/Merriweather-LightItalic.ttf"; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* HackerNewsFeed.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HackerNewsFeed.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = HackerNewsFeed/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = HackerNewsFeed/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = HackerNewsFeed/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		3669A1FD3B8E4C37BBC970CD /* Merriweather-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Merriweather-Regular.ttf"; path = "../assets/fonts/Merriweather-Regular.ttf"; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-HackerNewsFeed.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HackerNewsFeed.debug.xcconfig"; path = "Target Support Files/Pods-HackerNewsFeed/Pods-HackerNewsFeed.debug.xcconfig"; sourceTree = "<group>"; };
+		4339364B13B44D0FAA9E699D /* Merriweather-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Merriweather-ExtraBold.ttf"; path = "../assets/fonts/Merriweather-ExtraBold.ttf"; sourceTree = "<group>"; };
+		52CD006FE05242BE998FBCA4 /* Merriweather-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Merriweather-SemiBold.ttf"; path = "../assets/fonts/Merriweather-SemiBold.ttf"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-HackerNewsFeed.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-HackerNewsFeed.release.xcconfig"; path = "Target Support Files/Pods-HackerNewsFeed/Pods-HackerNewsFeed.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-HackerNewsFeed.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-HackerNewsFeed.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		607FC6B374024881A3DB1320 /* Merriweather-ExtraBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Merriweather-ExtraBoldItalic.ttf"; path = "../assets/fonts/Merriweather-ExtraBoldItalic.ttf"; sourceTree = "<group>"; };
+		69EF53455DEC4EEF8621B39D /* Merriweather-SemiBoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Merriweather-SemiBoldItalic.ttf"; path = "../assets/fonts/Merriweather-SemiBoldItalic.ttf"; sourceTree = "<group>"; };
+		6D9B61C63A7342449C9280EF /* Merriweather-BlackItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Merriweather-BlackItalic.ttf"; path = "../assets/fonts/Merriweather-BlackItalic.ttf"; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = HackerNewsFeed/AppDelegate.swift; sourceTree = "<group>"; };
+		80B76E7294FA4B54AE214D3F /* Merriweather-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Merriweather-Bold.ttf"; path = "../assets/fonts/Merriweather-Bold.ttf"; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = HackerNewsFeed/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		877BBE251C614DEB9C128702 /* Merriweather-BoldItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Merriweather-BoldItalic.ttf"; path = "../assets/fonts/Merriweather-BoldItalic.ttf"; sourceTree = "<group>"; };
+		9E0092E234C242EF8CC6B8CD /* Merriweather-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Merriweather-Medium.ttf"; path = "../assets/fonts/Merriweather-Medium.ttf"; sourceTree = "<group>"; };
+		E3BC03B8E3E64E3BA6EE3F75 /* Merriweather-MediumItalic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Merriweather-MediumItalic.ttf"; path = "../assets/fonts/Merriweather-MediumItalic.ttf"; sourceTree = "<group>"; };
+		E4C304D3CC1C4424BB15F901 /* Merriweather-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Merriweather-Light.ttf"; path = "../assets/fonts/Merriweather-Light.ttf"; sourceTree = "<group>"; };
+		E8B0933B814E44F6B71FD124 /* Merriweather-Italic.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Merriweather-Italic.ttf"; path = "../assets/fonts/Merriweather-Italic.ttf"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
@@ -60,6 +88,27 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
+		59AB72582619418FBA54F430 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				9E0092E234C242EF8CC6B8CD /* Merriweather-Medium.ttf */,
+				80B76E7294FA4B54AE214D3F /* Merriweather-Bold.ttf */,
+				3669A1FD3B8E4C37BBC970CD /* Merriweather-Regular.ttf */,
+				E4C304D3CC1C4424BB15F901 /* Merriweather-Light.ttf */,
+				877BBE251C614DEB9C128702 /* Merriweather-BoldItalic.ttf */,
+				6D9B61C63A7342449C9280EF /* Merriweather-BlackItalic.ttf */,
+				52CD006FE05242BE998FBCA4 /* Merriweather-SemiBold.ttf */,
+				4339364B13B44D0FAA9E699D /* Merriweather-ExtraBold.ttf */,
+				607FC6B374024881A3DB1320 /* Merriweather-ExtraBoldItalic.ttf */,
+				E8B0933B814E44F6B71FD124 /* Merriweather-Italic.ttf */,
+				69EF53455DEC4EEF8621B39D /* Merriweather-SemiBoldItalic.ttf */,
+				E3BC03B8E3E64E3BA6EE3F75 /* Merriweather-MediumItalic.ttf */,
+				004B8AFF5C8B4F40B463B1EE /* Merriweather-Black.ttf */,
+				1384F682FC0D4B478123AFAA /* Merriweather-LightItalic.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
 		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
 			isa = PBXGroup;
 			children = (
@@ -75,6 +124,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				59AB72582619418FBA54F430 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -161,6 +211,20 @@
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				3B745A1131484D3AED150ED7 /* PrivacyInfo.xcprivacy in Resources */,
+				C1F263A3DC67416B81880433 /* Merriweather-Medium.ttf in Resources */,
+				CC2D684A3AA440ADB0B074B7 /* Merriweather-Bold.ttf in Resources */,
+				E5E96BB7419C46FA9FF9D927 /* Merriweather-Regular.ttf in Resources */,
+				1A515E4308DF479F90597466 /* Merriweather-Light.ttf in Resources */,
+				8C544C9C1F084F3EA7EAA2B5 /* Merriweather-BoldItalic.ttf in Resources */,
+				57FAA6927BBF4CF0956C77BC /* Merriweather-BlackItalic.ttf in Resources */,
+				94ED1800244240C5BB9F8122 /* Merriweather-SemiBold.ttf in Resources */,
+				EE41FBD100B34D66B51BB1BB /* Merriweather-ExtraBold.ttf in Resources */,
+				0C005AD525FA42578ACF21B5 /* Merriweather-ExtraBoldItalic.ttf in Resources */,
+				F128E3A5FA804D38A1089A41 /* Merriweather-Italic.ttf in Resources */,
+				40C6CC16515D4E9885F7F44C /* Merriweather-SemiBoldItalic.ttf in Resources */,
+				4EE8668F4A5441958823C95C /* Merriweather-MediumItalic.ttf in Resources */,
+				DF72AEBECDD44051A510AC44 /* Merriweather-Black.ttf in Resources */,
+				2B0AD77DA51A46C1BD6FA5C0 /* Merriweather-LightItalic.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -262,6 +326,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = HackerNewsFeed/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HackerNewsFeed;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -273,7 +338,7 @@
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = dev.dezza.HackerNewsFeed;
 				PRODUCT_NAME = HackerNewsFeed;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
@@ -291,6 +356,7 @@
 				CLANG_ENABLE_MODULES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				INFOPLIST_FILE = HackerNewsFeed/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HackerNewsFeed;
 				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -302,7 +368,7 @@
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = dev.dezza.HackerNewsFeed;
 				PRODUCT_NAME = HackerNewsFeed;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_VERSION = 5.0;

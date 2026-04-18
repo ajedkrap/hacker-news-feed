@@ -1,0 +1,61 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/Merriweather-Black.ttf",
+      "sha1": "2dd4b0aee2806971d26381c1541958d6725020f0"
+    },
+    {
+      "path": "assets/fonts/Merriweather-BlackItalic.ttf",
+      "sha1": "12e6a61ed88f8b8a280ec1b15357509c4c8539e2"
+    },
+    {
+      "path": "assets/fonts/Merriweather-Bold.ttf",
+      "sha1": "96846cf9c5e248997bb1a8dcf62047f2aa7c8332"
+    },
+    {
+      "path": "assets/fonts/Merriweather-BoldItalic.ttf",
+      "sha1": "cab0a5498b7be9b07bfb7aa2774551b940509f31"
+    },
+    {
+      "path": "assets/fonts/Merriweather-ExtraBold.ttf",
+      "sha1": "76ede1e5802bab84172680e5eb5db4fb784d40b0"
+    },
+    {
+      "path": "assets/fonts/Merriweather-ExtraBoldItalic.ttf",
+      "sha1": "0f35a0b7485a939dcbbef2c56502d9ce3fdebb60"
+    },
+    {
+      "path": "assets/fonts/Merriweather-Italic.ttf",
+      "sha1": "1e164e6188014239ada391c2265e4d48c5b19fd3"
+    },
+    {
+      "path": "assets/fonts/Merriweather-Light.ttf",
+      "sha1": "c9d9a8ba7bf6a931dd4a4431da7c709bb30ef6d7"
+    },
+    {
+      "path": "assets/fonts/Merriweather-LightItalic.ttf",
+      "sha1": "de1f58d9b070fe16cbcf3764b561307062aac5bf"
+    },
+    {
+      "path": "assets/fonts/Merriweather-Medium.ttf",
+      "sha1": "0edeeb3e329f999753d698316cf4d38d1a7c53a9"
+    },
+    {
+      "path": "assets/fonts/Merriweather-MediumItalic.ttf",
+      "sha1": "9cd8367733ad0a9ee2fc3b6c55a7eb25ef4a8ea6"
+    },
+    {
+      "path": "assets/fonts/Merriweather-Regular.ttf",
+      "sha1": "a9cb53e35102c374bdf34e198d62fd3505bcd4a3"
+    },
+    {
+      "path": "assets/fonts/Merriweather-SemiBold.ttf",
+      "sha1": "de7a40b1e7064e936a625cddbc2693b2d27fd1af"
+    },
+    {
+      "path": "assets/fonts/Merriweather-SemiBoldItalic.ttf",
+      "sha1": "6779b534ed1d6f351a89820746c6701d031d3c7a"
+    }
+  ]
+}

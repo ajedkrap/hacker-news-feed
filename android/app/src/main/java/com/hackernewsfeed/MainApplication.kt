@@ -1,4 +1,4 @@
-package com.hackernewsfeed
+package dev.dezza.hackernewsfeed
 
 import android.app.Application
 import com.facebook.react.PackageList

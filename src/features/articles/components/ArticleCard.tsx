@@ -2,6 +2,7 @@ import React, { memo } from 'react';
 import { View, Text, Image, TouchableOpacity, StyleSheet } from 'react-native';
 import { Article } from '../../../shared/types/article';
 import { formatRelativeTime } from '../utils/formatTime';
+import { colors, fonts, typography } from '../../../shared/theme';
 
 interface ArticleCardProps {
   article: Article;
@@ -12,7 +13,9 @@ const ArticleCard: React.FC<ArticleCardProps> = ({ article, onPress }) => {
   return (
     <TouchableOpacity style={styles.container} onPress={() => onPress(article)}>
       <Image
-        source={{ uri: `https://www.google.com/s2/favicons?domain=${article.domain}&sz=64` }}
+        source={{
+          uri: `https://www.google.com/s2/favicons?domain=${article.domain}&sz=64`,
+        }}
         style={styles.favicon}
       />
       <View style={styles.content}>
@@ -50,31 +53,30 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   title: {
-    fontSize: 16,
-    fontWeight: '600',
-    color: '#1a1a1a',
-    lineHeight: 22,
+    ...typography.subheading,
+    color: colors.text,
+  },
+  domain: {
+    ...typography.caption,
+    color: colors.textSecondary,
+  },
+  score: {
+    ...typography.caption,
+    color: colors.primary,
+    fontFamily: fonts.semiBold,
+  },
+  time: {
+    ...typography.caption,
+    color: colors.textMuted,
   },
   meta: {
     flexDirection: 'row',
     alignItems: 'center',
     marginTop: 6,
   },
-  domain: {
-    fontSize: 13,
-    color: '#666',
-  },
+
   separator: {
     marginHorizontal: 6,
-    color: '#999',
-  },
-  score: {
-    fontSize: 13,
-    color: '#ff6600',
-    fontWeight: '500',
-  },
-  time: {
-    fontSize: 13,
     color: '#999',
   },
 });
