@@ -8,11 +8,11 @@ import {
   StyleSheet,
 } from 'react-native';
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
-import { RootStackParamList } from '../../../shared/types/navigation';
+import { FeedStackParamList } from '../../../shared/types/navigation';
 import { formatRelativeTime } from '../utils/formatTime';
 import ShareButton from '../components/ShareButton';
 
-type Props = NativeStackScreenProps<RootStackParamList, 'ArticleDetail'>;
+type Props = NativeStackScreenProps<FeedStackParamList, 'ArticleDetail'>;
 
 const ArticleDetailScreen: React.FC<Props> = ({ route, navigation }) => {
   const { article } = route.params;

@@ -8,6 +8,7 @@ interface EmptyStateProps {
 const EmptyState: React.FC<EmptyStateProps> = ({ message = 'No stories found' }) => {
   return (
     <View style={styles.container}>
+      {/* // TODO: Add ICON */}
       <Text style={styles.title}>{message}</Text>
     </View>
   );

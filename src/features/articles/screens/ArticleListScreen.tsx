@@ -1,16 +1,29 @@
-import React, { useEffect, useCallback, useRef } from 'react';
-import { FlatList, RefreshControl, StyleSheet, View } from 'react-native';
+import React, {
+  useEffect,
+  useCallback,
+  useRef,
+  useState,
+  useMemo,
+} from 'react';
+import {
+  FlatList,
+  RefreshControl,
+  StyleSheet,
+  View,
+  TextInput,
+} from 'react-native';
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
-import { RootStackParamList } from '../../../shared/types/navigation';
-import { Article } from '../../../shared/types/article';
+import { FeedStackParamList } from '../../../shared/types/navigation';
+import type { Article } from '../../../shared/types/article';
 import { useArticles } from '../hooks/useArticles';
+import { useDebounce } from '../hooks/useDebounce';
 import ArticleCard from '../components/ArticleCard';
 import SortToggle from '../components/SortToggle';
 import SkeletonLoader from '../components/SkeletonLoader';
 import ErrorState from '../../../shared/components/ErrorState';
 import EmptyState from '../../../shared/components/EmptyState';
 
-type Props = NativeStackScreenProps<RootStackParamList, 'ArticleList'>;
+type Props = NativeStackScreenProps<FeedStackParamList, 'ArticleList'>;
 
 const ITEM_HEIGHT = 88; // approximate row height for getItemLayout
 
@@ -25,6 +38,17 @@ const ArticleListScreen: React.FC<Props> = ({ navigation }) => {
     refreshArticles,
     setSortOption,
   } = useArticles();
+
+  const [searchQuery, setSearchQuery] = useState('');
+  const debouncedQuery = useDebounce<string>(searchQuery, 500);
+
+  const filteredArticles = useMemo(() => {
+    return debouncedQuery
+      ? articles.filter(a =>
+          a.title.toLowerCase().includes(debouncedQuery.toLowerCase()),
+        )
+      : articles;
+  }, [articles, debouncedQuery]);
 
   const flatListRef = useRef<FlatList<Article>>(null);
 
@@ -69,10 +93,17 @@ const ArticleListScreen: React.FC<Props> = ({ navigation }) => {
 
   return (
     <View style={styles.container}>
+      <TextInput
+        style={styles.searchInput}
+        placeholder="Search stories..."
+        placeholderTextColor="#999"
+        value={searchQuery}
+        onChangeText={setSearchQuery}
+      />
       <SortToggle current={sortOption} onToggle={setSortOption} />
       <FlatList
         ref={flatListRef}
-        data={articles}
+        data={filteredArticles}
         renderItem={renderItem}
         keyExtractor={keyExtractor}
         getItemLayout={getItemLayout}
@@ -97,6 +128,14 @@ const styles = StyleSheet.create({
   },
   emptyList: {
     flex: 1,
+  },
+  searchInput: {
+    backgroundColor: '#fff',
+    paddingHorizontal: 16,
+    paddingVertical: 10,
+    fontSize: 16,
+    borderBottomWidth: StyleSheet.hairlineWidth,
+    borderBottomColor: '#e0e0e0',
   },
 });
 
