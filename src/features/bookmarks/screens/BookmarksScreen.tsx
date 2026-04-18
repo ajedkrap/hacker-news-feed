@@ -1,11 +1,15 @@
-import React, { useCallback } from 'react';
+import React, { useCallback, useRef } from 'react';
 import {
   View,
   FlatList,
+  Text,
   TouchableOpacity,
   StyleSheet,
-  Alert,
 } from 'react-native';
+import Swipeable from 'react-native-gesture-handler/ReanimatedSwipeable';
+import type { SwipeableMethods } from 'react-native-gesture-handler/ReanimatedSwipeable';
+
+
 import { NativeStackScreenProps } from '@react-navigation/native-stack';
 import { BookmarkStackParamList } from '../../../shared/types/navigation';
 import { useBookmarkStore } from '../store/bookmarkStore';
@@ -17,6 +21,7 @@ type Props = NativeStackScreenProps<BookmarkStackParamList, 'BookmarkList'>;
 
 const BookmarksScreen: React.FC<Props> = ({ navigation }) => {
   const { bookmarks, removeBookmark } = useBookmarkStore();
+  const openRowRef = useRef<SwipeableMethods | null>(null);
 
   const handlePress = useCallback(
     (article: Article) => {
@@ -25,31 +30,33 @@ const BookmarksScreen: React.FC<Props> = ({ navigation }) => {
     [navigation],
   );
 
-  const handleLongPress = useCallback(
-    (article: Article) => {
-      Alert.alert(
-        'Remove Bookmark',
-        `Remove "${article.title}" from bookmarks?`,
-        [
-          { text: 'Cancel', style: 'cancel' },
-          {
-            text: 'Remove',
-            style: 'destructive',
-            onPress: () => removeBookmark(article.id),
-          },
-        ],
-      );
-    },
+  const renderRightActions = useCallback(
+    (id: number) => (
+      <TouchableOpacity
+        style={styles.removeAction}
+        onPress={() => removeBookmark(id)}
+      >
+        <Text style={styles.removeText}>Remove</Text>
+      </TouchableOpacity>
+    ),
     [removeBookmark],
   );
 
   const renderItem = useCallback(
     ({ item }: { item: Article }) => (
-      <TouchableOpacity onLongPress={() => handleLongPress(item)}>
+      <Swipeable
+        ref={openRowRef}
+        renderRightActions={() => renderRightActions(item.id)}
+        onSwipeableWillOpen={() => {
+          if (openRowRef.current && openRowRef.current !== null) {
+            openRowRef.current.close();
+          }
+        }}
+      >
         <ArticleCard article={item} onPress={handlePress} />
-      </TouchableOpacity>
+      </Swipeable>
     ),
-    [handlePress, handleLongPress],
+    [handlePress, renderRightActions],
   );
 
   const keyExtractor = useCallback((item: Article) => item.id.toString(), []);
@@ -70,6 +77,16 @@ const BookmarksScreen: React.FC<Props> = ({ navigation }) => {
 const styles = StyleSheet.create({
   container: { flex: 1, backgroundColor: '#f5f5f5' },
   emptyList: { flex: 1 },
+  removeAction: {
+    backgroundColor: '#d32f2f',
+    justifyContent: 'center',
+    alignItems: 'center',
+    width: 100,
+  },
+  removeText: {
+    color: '#fff',
+    fontWeight: '600',
+  },
 });
 
 export default BookmarksScreen;
